@@ -10,3 +10,5 @@ practice/
 myrag/
 mytracks/
 fde-offline/
+
+.venv-langgraph/
