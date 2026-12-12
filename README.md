@@ -35,3 +35,9 @@ python -m unittest -v
 |想部署到本地|[HTTP](lessons/09.md) → [本地模型](lessons/10.md) → [容器](lessons/11.md) → [恢复与交接](lessons/12.md)|
 
 默认路径使用字符二元组向量和原文摘录，便于逐步算出答案。第 10 课另接本机 Ollama。教学服务只读，单一身份，勿直接对公网开放。没有在线支付、真实理赔或自动审批功能。
+
+## 实战加练与复验
+
+- [PostgreSQL 查询计划、撤权缓存、人工审批](lessons/extensions.md)
+- [从错误到修正的测试记录](验证.md)
+- 安装 `python -m pip install -r requirements.txt` 后运行 `sh check.sh`。中途的一次 16/18 是主动引入的故障，最后应回到 18/18。Docker 与真实模型分别按第 11、10 课验证。

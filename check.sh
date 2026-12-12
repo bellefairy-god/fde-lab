@@ -1,6 +1,8 @@
 set -eu
 python tickets.py
 python claims.py
+python workflow.py
+python cache_lab.py
 python solution.py
 python -m unittest -v
 python evaluate.py
