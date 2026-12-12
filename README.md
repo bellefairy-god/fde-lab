@@ -42,4 +42,4 @@ A–D 四节用纸笔演算。01–12 技术课按 18 项组织，代码直接�
 
 ## LangGraph 审批实训
 
-把工单 Agent 改成可暂停、可恢复的图流程，并核对旧教程的 API 迁移。[开始 P5](lessons/P5.md)
+从空白 Python 文件写出状态图，逐步加入分支、并行、循环、审批、SQLite 恢复、RAG、评测与综合项目。[LangGraph 九次实训](LangGraph学习路线.md)
