@@ -1,0 +1,10 @@
+id,account,severity,status,minutes_open,summary,impact
+1,A,sev1,open,60,住宿,3
+2,A,sev2,closed,15,发票,1
+3,B,sev1,closed,30,住宿,2
+4,A,sev2,open,45,年假,2
+5,B,sev1,open,20,发票,3
+6,A,sev3,open,10,开户,1
+6,A,sev3,open,10,开户,1
+7,A,sev9,open,,年假,2
+8,A,sev1,unknown,10,开户,1
