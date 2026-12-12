@@ -1,0 +1,14 @@
+*
+!requirements.txt
+!wheels/
+!data/rules.csv
+!data/cities.csv
+!practice/service.py
+!practice/store.py
+!practice/pieces.py
+!practice/tokens.py
+!practice/lexical.py
+!practice/vectors.py
+!practice/fusion.py
+!practice/lookup.py
+!practice/safe.py
